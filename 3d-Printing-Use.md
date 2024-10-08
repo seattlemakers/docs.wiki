@@ -11,7 +11,8 @@ Awesome reasons for using PrusaSlicer:
 * If you slice on-site on your laptop, you can wirelessly send print jobs to the printers. No touching of SD cards or the public computer.
 * It is optimized for use with our Prusa MK3s Printers (same company).
 
-> **ℹ️ Note**: You may need to be re-certified if you previously used Simplify3D, but many of the lessons you’ve learned about our previous printers will still be relevant. Printing will be easier than ever before.
+> [!NOTE]
+> You may need to be re-certified if you previously used Simplify3D, but many of the lessons you’ve learned about our previous printers will still be relevant. Printing will be easier than ever before.
 
 \* If needed, Simply3D is still on the computer here at the space, but it will not be the preferred method or updated.
 
@@ -76,7 +77,8 @@ To ensure that our printers continue to operate at peak efficiency please use ou
 #### Default Printer Profiles & Settings
 These are the recommended starting settings for our printers. As part of the [3D printer certification](https://seattlemakers.org/catalog/), we show you step by step how to use PrusaSlicer if it is your first time.
 
-> **ℹ️ Note**: The rest of this sections assumes you have installed our profiles. Please see above for instructions on installing our printer profiles.
+> [!NOTE]
+> The rest of this sections assumes you have installed our profiles. Please see above for instructions on installing our printer profiles.
 
 **Jinja & Admiral** – Prusa MK3s
 
@@ -151,7 +153,8 @@ As always, Maketeers are here to help if you have questions about slicing.
 ### 3. Send G-Code To Printer (Start Printer)
 **No longer will you have to transfer your files to an SD card,** and then manually insert the card into the printer. Using a raspberry pi and a program called [OctoPrint](https://octoprint.org/), we now can send our G-Code directly from the slicer or web interface to the printer.
 
-> **ℹ️ Note**: If you are having trouble with an Octoprint Interface, please ask a Maketeer. SD cards can be used as a backup, but please defer to them to make that determination.
+> [!NOTE]
+> If you are having trouble with an Octoprint Interface, please ask a Maketeer. SD cards can be used as a backup, but please defer to them to make that determination.
 
 #### There are two ways to send your print.
 ##### Directly from PrusaSlicer
