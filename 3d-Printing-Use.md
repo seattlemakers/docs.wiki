@@ -7,14 +7,12 @@ To print FDM at Seattle Makers, we use software (called a slicer) named PrusaSli
 Awesome reasons for using PrusaSlicer:
 * You can test slicing (preparing prints) files at home.
 * It’s free.
-* Competitive feature-wise as compared to Simplify3D (a $100 software).
 * If you slice on-site on your laptop, you can wirelessly send print jobs to the printers. No touching of SD cards or the public computer.
-* It is optimized for use with our Prusa MK3s Printers (same company).
+* It is optimized for use with our Prusa MK4 Printers (same company).
 
 > [!NOTE]
 > You may need to be re-certified if you previously used Simplify3D, but many of the lessons you’ve learned about our previous printers will still be relevant. Printing will be easier than ever before.
 
-\* If needed, Simply3D is still on the computer here at the space, but it will not be the preferred method or updated.
 
 ## First Time Setting up PrusaSlicer
 ### PrusaSlicer Software
@@ -22,7 +20,7 @@ Awesome reasons for using PrusaSlicer:
 
 The latest stable release of PrusaSlicer can be always found on the Prusa website in the [DRIVERS & APPS package](https://www.prusa3d.com/drivers/), and it’s available for Windows, Mac OS X, and Linux. The package also includes test objects and printer drivers, but you can choose to install only PrusaSlicer.
 
-1. You can also download a standalone installer for your computer at [PrusaSlicer introduction](https://www.prusa3d.com/page/prusaslicer_424/) & download or at [our GitHub](https://github.com/prusa3d/PrusaSlicer/releases).
+1. You can also download a standalone installer for your computer at [PrusaSlicer introduction](https://www.prusa3d.com/page/prusaslicer_424/) & download or at [their GitHub](https://github.com/prusa3d/PrusaSlicer/releases).
 2. Download the appropriate file type for your computer 
 3. Allocate Download Folder  
 
@@ -35,21 +33,17 @@ Upon opening PrusaSlicer the first time, the Configuration assistant will automa
 
 Then select:
 
-Three check boxes shown here for the Original Prusa i3 MK3S & MK3S+. (.25, .4, .6, .8)
+The check boxes shown here for the Original Prusa i3 MK3S & MK3S+. (0.4, 0.6, 0.8 nozzles)
+Do the same for Prusa MK4 Input Shaper
 ![](https://seattlemakers.org/wp-content/uploads/2021/08/2021-08-28_17-28-02-768x584.jpg)
 Click next until you see Filament Profiles Selection. Click All, then Finish.
 ![](https://seattlemakers.org/wp-content/uploads/2020/08/2020-12-19_18-29-00-768x586.png)
 Click All, then Finish.
 
 ## Setting up Printer Profiles & Settings
-Our Prusa MK3s printers are stock, so using the default profiles we just installed in PrusaSlicer should work fine. However, we also have some non-Prusa printers that have some specialized profiles, as well as needing to add our filament profile. Franklin, our large format printer, is one example. We have our profiles online for download, so you can install them for your use.
+Our Prusa MK4 printers are stock, so using the default profiles we just installed in PrusaSlicer should work fine. 
 
-### [Download our custom profiles by clicking here.](https://github.com/dorfman2/SeattleMakersPrinterProfiles/archive/refs/heads/master.zip)
-* Unzip the file
-* Open PrusaSlicer and click on File>Import>Import Config Bundle
-* Select the file SeattleMakers_config_bundle.ini to import all the profiles for our printers.
-* If they import successfully, congratulations!
-![Import Config Bundles](https://seattlemakers.org/wp-content/uploads/2020/08/2020-08-08_14-50-12.png)
+The custom profiles that we used to use are no longer required.
 
  
 
@@ -59,7 +53,7 @@ Our Prusa MK3s printers are stock, so using the default profiles we just install
 * Use gentle pressure or twisting to break parts loose when removing parts from a print bed.  If this does not work, use the supplied tools.  This will keep the machines, your hands, and your print in good shape.
 Start at one corner of the part and move slowly when using the supplied print removal tools. Only apply the necessary amount of pressure. Most parts can be freed by getting the scraper just under the part, then twisting the scraper slightly to loosen the part. 
 * Always push away from yourself. Never put your hand or any part of your body in the potential path of the sharp object.
-* This 3D Printer is only compatible with 1.75mm PLA filament.  Wait for the printer to completely stop before removing the print  Stay an arm’s length away from the printer when in use
+* This 3D Printer is only compatible with 1.75mm diameter filament.  Wait for the printer to completely stop before removing the print  Stay an arm’s length away from the printer when in use
 * If there is visible damage to the printer before, during or after use, inform staff/ volunteers. 
 * Always keep the area clean  Inform staff/ volunteers if filaments need to be replaced or any tools/equipment is missing. 
 * Only use the cleaning equipment provided 
@@ -72,7 +66,7 @@ The overview of Printing!
 3. Send G-Code to printer (Print!)
 
 ### 1. Slice Your File
-To ensure that our printers continue to operate at peak efficiency please use our [profiles](https://github.com/dorfman2/SeattleMakersPrinterProfiles). How to install them is shown right above this post.
+To ensure that our printers continue to operate at peak efficiency, please use the most up-to-date stock profiles.
 
 #### Default Printer Profiles & Settings
 These are the recommended starting settings for our printers. As part of the [3D printer certification](https://seattlemakers.org/catalog/), we show you step by step how to use PrusaSlicer if it is your first time.
@@ -80,17 +74,17 @@ These are the recommended starting settings for our printers. As part of the [3D
 > [!NOTE]
 > The rest of this sections assumes you have installed our profiles. Please see above for instructions on installing our printer profiles.
 
-**Jinja & Admiral** – Prusa MK3s
+**Jinja & Admiral** – Prusa MK4s
 
 |||
 |:-|:-|
-|Print Settings:|**0.20mm QUALITY**|
-|Filament:|**eSun PLA +**|
-|Physical Printer:|**Original Prusa i3 MK3S - Jinja**|
+|Print Settings:|**0.20mm STRUCTURAL**|
+|Filament:|**ESUN PLA +**|
+|Printer: Original Prusa MK4 Input Shaper|
 
 After choosing the preferred settings in PrusaSlicer:
 
-* Import your model (STL, OBJ, AMF, 3MF)
+* Import your model (STL, OBJ, AMF, 3MF, STEP)
 * Arrange on build plate
 * Make necessary changes to layer height or other settings.
 * Slice your file
@@ -108,9 +102,14 @@ As always, Maketeers are here to help if you have questions about slicing.
   * If the print fails and has to be stopped mid-print, you will only be charged for the time the print was running and be refunded the difference.
 3. Choose Spring Steel Bed Type
   * Determine the correct Spring Steel Sheet (bed) to use based on Filament Type
-    * PLA, ASA, PP = Smooth Sheet
-    * PETG, TPU, FLEX = Textured Sheet
+    * PLA = Smooth Sheet
+    * PETG, TPU (FLEX) = Textured Sheet
   * Steps to change Spring Steel Sheet (bed) – **Please follow these instructions carefully, not following all steps will result in damage to the printer. [This article goes into more detail about changing the steel sheets.](https://help.prusa3d.com/en/article/steel-sheet-profiles_1955)**
+
+> [!NOTE]
+> This is only required for Goddard, who is still a MK3S+.
+
+
     * Sheets are kept on the shelf below the printers
     * Remove the current spring steel sheet
     * Grab new sheet, remove the clip with the label “Change Type,” and place it on the old sheet.
@@ -144,21 +143,19 @@ As always, Maketeers are here to help if you have questions about slicing.
     * Press the Button to load (Franklin will load automatically when it reaches temp)
     * If filament is flowing correctly
       * For Prusa
-        * Extruding Correctly? Yes
-      * For Franklin
-        * Continue Purge? No
+        * Filament extruding and color correct? "Yes"
     * Remove extruded filament from nozzle.
  
 
 ### 3. Send G-Code To Printer (Start Printer)
-**No longer will you have to transfer your files to an SD card,** and then manually insert the card into the printer. Using a raspberry pi and a program called [OctoPrint](https://octoprint.org/), we now can send our G-Code directly from the slicer or web interface to the printer.
+**No longer will you have to transfer your files to an SD card,** and then manually insert the card into the printer. Using a raspberry pi and a program called PrusaLink, we now can send our G-Code directly from the slicer or web interface to the printer.
 
 > [!NOTE]
-> If you are having trouble with an Octoprint Interface, please ask a Maketeer. SD cards can be used as a backup, but please defer to them to make that determination.
+> If you are having trouble with a Prusalink Interface, please ask a Maketeer. SD cards can be used as a backup, but please defer to them to make that determination.
 
 #### There are two ways to send your print.
 ##### Directly from PrusaSlicer
-This requires you to install an API Key in PrusaSlicer. Please contact Jeff on Slack (@Jeff) to get the API key. This allows you to send files to OctoPrint and start your print without using the web browser.
+This requires you to install an API Key in PrusaSlicer. Please contact William on Discord to get the API key. This allows you to send files to Prusalink and start your print without using the web browser.
 
 After you’ve finished slicing:
 
