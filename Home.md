@@ -19,10 +19,10 @@ If you know which department you're looking for, start there:
 
 Each is divided into four sections ([why?](https://diataxis.fr/)), depending on the kind of help you need:
 
--   [Tutorials](Tutorials/Home) - learning-oriented experiences: e.g. _I want to learn how to safely make my first cut on the laser_
--   [How-to guides](How-To/Home) - goal-oriented directions: e.g. _I need a recipe to cut and etch in the same design on the laser cutter_
--   [Reference](Refererence/Home) - information-oriented technical description: e.g. _I need technical details about what fits inside the laser cutter_  
--   [Explanation](Explanation/Home) - understanding-oriented discussion: e.g. _I want to understand the principles of how the laser focus works_
+-   [[Tutorials]] - learning-oriented experiences: e.g. _I want to learn how to safely make my first cut on the laser_
+-   [[How-to guides|How-To]] - goal-oriented directions: e.g. _I need a recipe to cut and etch in the same design on the laser cutter_
+-   [[Reference]] - information-oriented technical description: e.g. _I need technical details about what fits inside the laser cutter_  
+-   [[Explanation]] - understanding-oriented discussion: e.g. _I want to understand the principles of how the laser focus works_
 
 ## Contributing to the wiki
 We'd welcome your help in making our wiki awesome! See [[Contributing]] for details about how to get edit access, and structure your contributions.
