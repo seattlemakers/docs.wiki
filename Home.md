@@ -7,15 +7,15 @@ Trying to remember how to set up a 3D print? We have a page for that! Want to kn
 ## Where to find what you need
 If you know which department you're looking for, start there:
 
-- [[3D Printing|Departments/3D-Printing]]
-- [[CNC|Departments/CNC]]
-- [[Ceramics|Departments/Ceramics]]
-- [[Electronics|Departments/Electronics]]
-- [[Laser Cutting|Departments/Laser Cutting]]
-- [[Metalworking|Departments/Metalworking]]
-- [[Screen Printing|Departments/Screen Printing]]
-- [[Sewing|Departments/Sewing]]
-- [[Woodworking|Departments/Woodworking]]
+- [[3D Printing]]
+- [[CNC]]
+- [[Ceramics]]
+- [[Electronics]]
+- [[Laser Cutting]]
+- [[Metalworking]]
+- [[Screen Printing]]
+- [[Sewing]]
+- [[Woodworking]]
 
 Each is divided into four sections ([why?](https://diataxis.fr/)), depending on the kind of help you need:
 
