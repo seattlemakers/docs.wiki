@@ -1,4 +1,4 @@
-If you'd like to contribute to the wiki, please do! Ask for edit access in our [Discord server in `#wiki`]().
+If you'd like to contribute to the wiki, please do! Ask for edit access in our [Discord server in `#wiki`](https://discord.com/channels/1211155756770918450/1293045911945216070).
 
 ## Philosophy
 This wiki is structured around the principles outlined in [Diátaxis](https://diataxis.fr/):
