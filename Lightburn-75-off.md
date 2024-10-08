@@ -1,0 +1,34 @@
+> [!WARNING]
+> This is a conversion from <https://seattlemakers.org/wiki/lightburn-75-off/>. Contents are pending review.
+
+## Download
+### Free-trial option
+Download the free 30-day trial of Lightburn software for use on the laser cutters [here](https://lightburnsoftware.com/pages/trial-version-try-before-you-buy).  This is a great option for the remote certifications.
+
+### Full license option
+Purchase the Lightburn software license [here](https://lightburnsoftware.com/collections/frontpage/products/lightburn-dsp).  *Note: Seattle Makers monthly members get a discounted rate: use the discount code sent in your certification receipt email to pay only $30 (regularly $120).  If you are a member certified on the lasers and don’t have the code, send us an email (contact@seattlemakers.org) and we’ll send it to you.*
+
+## Setup after download and installation:
+When prompted, enter the following settings to enter our laser’s specification:
+ 1. Select “create manually”
+ 2. Select “Ruida”
+ 3. Click next
+ 4. Select “Serial / USB”
+ 5. Give your laser a clever name – this won’t impact setup
+ 6. Dimensions: X = 900mm, Y = 600mm
+ 7. Click next
+ 8. Select origin to be in the rear right
+ 9. Click next
+10. Click finish
+
+To find these settings manually, click on “Window” > “laser” > select the “devices” button:
+1. Select “create manually”
+ 2. Select “Ruida”
+ 3. Click next
+ 4. Select “Serial / USB”
+ 5. Give your laser a clever name – this won’t impact setup
+ 6. Dimensions: X = 900mm, Y = 600mm
+ 7. Click next
+ 8. Select origin to be in the rear right
+ 9. Click next
+10. Click finish
