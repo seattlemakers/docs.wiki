@@ -1,4 +1,5 @@
 #Seattle Makers 3D Printing Guide for FDM
+> [!WARNING] This is a conversion from <https://seattlemakers.org/wiki/3d-printing-use/>. Contents are pending review.
 
 To print FDM at Seattle Makers, we use software (called a slicer) named PrusaSlicer. There are many other slicers out there, but this works best with our printers. You can also set a profile for other printers that are not made by Prusa.  Below is a guide to getting started, as well as reference materials for those who have completed certification.
 
