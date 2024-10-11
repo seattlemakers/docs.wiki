@@ -27,3 +27,6 @@ Select all print profiles. Select "Elegoo Mars 3" under Printer Profiles.
 Install the profiles.
 
 Open PrusaSlicer.
+
+![image](https://github.com/user-attachments/assets/d0c2b4a8-39e3-4906-b7f9-cc05f2ed274b)
+
