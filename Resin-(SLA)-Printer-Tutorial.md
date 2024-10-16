@@ -50,7 +50,7 @@ Select "Material printing profile." In both columns, set "Delay before exposure"
 
 ![image](https://github.com/user-attachments/assets/4a399047-3b74-474a-9581-140bd4a9471b)
 
-### Set up model
+### Slice model
 
 Models in this tutorial are from ["Kitsune Collection"](https://www.printables.com/model/14761-kitsune-collection) by MZ4250 on Printables.com.
 
@@ -66,8 +66,35 @@ Rotate the model so there are no flat surfaces parallel to the buildplate. Resin
 
 ![image](https://github.com/user-attachments/assets/0b83fde4-7a23-470f-8745-3c68e9904ef7)
 
-Make sure your settings are 
+Make sure you have supports enabled everywhere and the pad below the object.
 
+![image](https://github.com/user-attachments/assets/771a2514-a2b6-4bbe-9c96-07c9c9f40e66)
 
-![image](https://github.com/user-attachments/assets/d0c2b4a8-39e3-4906-b7f9-cc05f2ed274b)
+Save the file before you slice.
+
+When you are ready, click "Slice now." It may take several minutes, depending on your computer.
+
+PrusaSlicer will automatically generate supports where needed. It might not seem like some of them are necessary, but they are much easier to remove than filament supports, so it's better to have too many than too few.
+
+If it looks good and doesn't throw an error, click "Export" and select a file location.
+
+PrusaSlicer will give a time estimate, but it's rarely correct.
+
+![image](https://github.com/user-attachments/assets/8bca2686-9254-4d8f-950c-8a5524009b20)
+
+### Convert file
+
+PrusaSlicer will export a .SL1 file, which the printer can't read. We need to open it in UVTools to convert it to a format the printer can read.
+
+Open UVTools and open the .SL1 file.
+
+![image](https://github.com/user-attachments/assets/00812050-1486-4378-a60a-955b52f84bb2)
+
+Convert the file to "Chitubox CTB (Encrypted)."
+
+![image](https://github.com/user-attachments/assets/f530636b-bc79-47e4-8f40-82cdcc3b1067)
+
+Save the .CTB file to the printer's USB drive.
+
+## Printing procedure
 
