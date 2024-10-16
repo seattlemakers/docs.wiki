@@ -1,6 +1,10 @@
 Resin printers, or SLA (stereolithography) printers, are a type of 3D printer that uses UV light to solidify a liquid resin into a solid model. Because they use light, resin printers can have much higher precision than FDM or filament-based printers. Resin printers are ideal for miniatures, keycaps, and other small, high-detail parts.
 
-### Important: **The resin printer setup at Seattle Makers is not yet ready for member use.** Resin printers require unique safety precautions and they will require a certification and PPE to operate. If you absolutely NEED to print something RIGHT NOW, ask Sam K. for guided use.
+The typical precision of our Elegoo Mars 3 is 0.1mm to 0.05mm in the Z direction and 0.035mm (35um) in the X and Y directions. Some resins suffer from shrinkage so their accuracy may not be as high as FDM printers.
+
+This tutorial assumes a basic familiarity with PrusaSlicer and FDM printers.
+
+### Important: The resin printer setup at Seattle Makers is not yet ready for member use. Resin printers require unique safety precautions and they will require a certification and PPE to operate. If you absolutely NEED to print something RIGHT NOW, ask Sam K. for guided use.
 
 ********
 ## Installing software
@@ -47,6 +51,22 @@ Select "Material printing profile." In both columns, set "Delay before exposure"
 ![image](https://github.com/user-attachments/assets/4a399047-3b74-474a-9581-140bd4a9471b)
 
 ### Set up model
+
+Models in this tutorial are from ["Kitsune Collection"](https://www.printables.com/model/14761-kitsune-collection) by MZ4250 on Printables.com.
+
+Save the file - sometimes PrusaSlicer can crash on import, and we don't want to lose any settings changes.
+
+Return to the "Platter" and drag and drop your model file into the PrusaSlicer window. PrusaSlicer supports importing these file types: [3MF, STL, STEP, OBJ, AMF](https://help.prusa3d.com/article/supported-file-formats_1772)
+
+![image](https://github.com/user-attachments/assets/c7a59b82-2b97-4d13-a3b5-5562d2ae4a56)
+
+Adjust the model's size to taste.
+
+Rotate the model so there are no flat surfaces parallel to the buildplate. Resin printers don't like having to pull up a bunch of new material at once; the surface will be warped and the print may fail. Layer lines will be more visible as the printer has less resolution in the Z direction, but it's a tradeoff.
+
+![image](https://github.com/user-attachments/assets/0b83fde4-7a23-470f-8745-3c68e9904ef7)
+
+Make sure your settings are 
 
 
 ![image](https://github.com/user-attachments/assets/d0c2b4a8-39e3-4906-b7f9-cc05f2ed274b)
