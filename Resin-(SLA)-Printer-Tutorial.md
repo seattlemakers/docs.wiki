@@ -88,6 +88,8 @@ PrusaSlicer will export a .SL1 file, which the printer can't read. We need to op
 
 Open UVTools and open the .SL1 file.
 
+The supports won't show up in the viewport, this is normal.
+
 ![image](https://github.com/user-attachments/assets/00812050-1486-4378-a60a-955b52f84bb2)
 
 Convert the file to "Chitubox CTB (Encrypted)."
