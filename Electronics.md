@@ -4,5 +4,6 @@ This is the department homepage for Electronics.
 ## How-to
 
 ## Reference
+- [EasyEDA to KiCAD footprint](https://github.com/seattlemakers/docs/wiki/EasyEDA2KiCAD)
 
 ## Explanation
