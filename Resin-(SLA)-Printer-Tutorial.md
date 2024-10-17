@@ -100,12 +100,16 @@ Save the .CTB file to the printer's USB drive.
 
 ## Printing procedure
 
-### Safety gear on! Be sure to wear **nitrile gloves**, **safety glasses**, and an [**organic vapor respirator**](https://www.homedepot.com/p/3M-P100-Household-Respirator-65021HA1-C/202080143?source=shoppingads&locale=en-US) whenever handling liquid resin or uncured parts or trash.
+### Safety gear on!
 
+Be sure to wear **nitrile gloves**, **safety glasses**, and an [**organic vapor respirator**](https://www.homedepot.com/p/3M-P100-Household-Respirator-65021HA1-C/202080143?source=shoppingads&locale=en-US) whenever handling liquid resin or uncured parts or trash.
 
+Open the fume hood and turn on the evacuation fan (on the right side). Remove the lid of the printer.
 
 ## Post-Processing
 
-### Safety gear on! Be sure to wear **nitrile gloves**, **safety glasses**, and an [**organic vapor respirator**](https://www.homedepot.com/p/3M-P100-Household-Respirator-65021HA1-C/202080143?source=shoppingads&locale=en-US) whenever handling liquid resin or uncured parts or trash.
+### Safety gear on!
+
+Be sure to wear **nitrile gloves**, **safety glasses**, and an [**organic vapor respirator**](https://www.homedepot.com/p/3M-P100-Household-Respirator-65021HA1-C/202080143?source=shoppingads&locale=en-US) whenever handling liquid resin, uncured parts, or trash.
 
 Resin prints need to be washed and cured for a few minutes after printing.
