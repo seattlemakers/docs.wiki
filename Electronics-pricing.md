@@ -24,6 +24,7 @@ Linked items will be found on the store page.
 - [Pixy CMU Cam5](https://seattlemakers.org/store/pixy-cmu-cam5/) (in the camera toolbox): $78.00
 - Monochrome OLED displays
 - Breadboards
+- Batteries
 - More to come
 
 ## MSRP Items
