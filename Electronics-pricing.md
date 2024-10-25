@@ -28,6 +28,9 @@ Linked items will be found on the store page.
 
 ## MSRP Items
 We ask that for these unmarked items, upon completing a project including them or breaking the seal on their original packaging, you donate the standard retail cost of the item to the space.
+
+*Please see QR codes downstairs to "donate"*
+
 - Single-board computers (e.g. Raspberry Pi)
 - Anything in its original packaging
 - Anything else worth more than $50
