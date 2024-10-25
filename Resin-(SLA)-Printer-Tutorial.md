@@ -1,3 +1,6 @@
+
+![unnamed](https://github.com/user-attachments/assets/74728bc7-6705-4ddc-bad2-a1f4267e974e)
+
 Resin printers, or SLA (stereolithography) printers, are a type of 3D printer that uses UV light to solidify a liquid resin into a solid model. Because they use light, resin printers can have much higher precision than FDM or filament-based printers. Resin printers are ideal for miniatures, keycaps, and other small, high-detail parts.
 
 The typical precision of our Elegoo Mars 3 is 0.1mm to 0.05mm in the Z direction and 0.035mm (35um) in the X and Y directions. Some resins suffer from shrinkage so their accuracy may not be as high as FDM printers.
@@ -98,6 +101,8 @@ Convert the file to "Chitubox CTB (Encrypted)."
 
 Save the .CTB file to the printer's USB drive.
 
+PrusaSlicer's time estimate is often very inaccurate - often the real time is double or triple what it says. UVTools will give a more accurate estimate but add an hour at least for safety, and don't forget post-processing.
+
 ## Printing procedure
 
 ### Safety gear on!
@@ -105,6 +110,36 @@ Save the .CTB file to the printer's USB drive.
 Be sure to wear **nitrile gloves**, **safety glasses**, and an [**organic vapor respirator**](https://www.homedepot.com/p/3M-P100-Household-Respirator-65021HA1-C/202080143?source=shoppingads&locale=en-US) whenever handling liquid resin or uncured parts or trash.
 
 Open the fume hood and turn on the evacuation fan (on the right side). Remove the lid of the printer.
+
+**If the printer's basin is empty:**
+
+Remove the lid of the printer.
+
+Use the touchscreen to raise the build platform halfway up the tower, so it's easily accessible.
+
+Wipe down the bottom and sides of the basin with KimWipes and isopropanol (IPA). Ensure there are no pieces of solid resin on the film.
+
+Remove the magnetic buildplate and clean both sides with KimWipes and IPA. Clean the build platform as well.
+
+Replace the magnetic buildplate on the print platform (orientation doesn't matter) and align it.
+
+**Important:** Ensure the basin screws are tight.
+
+![image](https://github.com/user-attachments/assets/255f419a-c969-48e0-8289-b85757263bd3)
+
+Shake the resin bottle thoroughly. Check the expiration date and ensure that it is at room temperature or warmer.
+
+Open the bottle and pour resin into the basin almost up to the fill line. It's OK to have too much resin for your print, but it's not OK to not have enough or to go above the fill line.
+
+![unnamed-1](https://github.com/user-attachments/assets/fb05060a-a44d-4422-b545-61caebe47194)
+
+Put the lid back on the printer and ensure it is aligned and in place.
+
+![unnamed](https://github.com/user-attachments/assets/bb240be3-f8dc-4afc-985c-1b427355a771)
+
+Insert the USB drive and tap "Print." Find the file you want to print, and press the red start button.
+
+Close the fume hood and wait for the print to finish!
 
 ## Post-Processing
 
