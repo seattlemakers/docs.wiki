@@ -28,7 +28,7 @@ Linked items will be found on the store page.
 - More to come
 
 ## MSRP Items
-For unmarked items, upon completing a project including them or breaking the seal on their original packaging, purchase them with the manufacturer's standard retail price.
+For unmarked items, upon completing a project including them or breaking the seal on their original packaging, purchase them with the manufacturer's standard retail price (the price Google says the item is).
 
 Follow the directions at [this link](https://seattlemakers.org/store/materials/) to purchase.
 
