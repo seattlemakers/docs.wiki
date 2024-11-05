@@ -6,7 +6,7 @@ If you would like to purchase items for use outside the makerspace (e.g., for te
 
 ## Always free
 
-These items are always free, unless you're using an excessive amount (over $10 worth of components per month) *Note: This may not seem like a lot, but in bulk, resistors, transistors, and other discreet components are often sold for less than a cent.*
+These items are always free for members.
 
 Contact Sam K. to purchase components in bulk.
 
@@ -30,7 +30,7 @@ Linked items will be found on the store page.
 ## MSRP Items
 For unmarked items, upon completing a project including them or breaking the seal on their original packaging, purchase them with the manufacturer's standard retail price (the price Google says the item is).
 
-Follow the directions at [this link](https://seattlemakers.org/store/materials/) to purchase.
+Follow the directions at [this link (seattlemakers.org/store/materials)](https://seattlemakers.org/store/materials/) to purchase.
 
 - Single-board computers (e.g. Raspberry Pi)
 - Displays
