@@ -12,7 +12,9 @@
 - Wire cart is a mess
 - Scrap bins are a mess
 - Wall is a mess
+  - Wall for store only?
 - Mechanical parts?
+  - William K. gridfinity system?
 - SMT component storage
 - Diversity of chip storage
 - Batteries
