@@ -1,13 +1,14 @@
 
 
 
-Screen Printing Resources
+**Screen Printing Resources**
 
 Local:
 
 [Michael's](https://www.michaels.com/)
 
 [Artisan and Craftsman Supply](https://artistcraftsman.com/printmaking/screen-printing)
+
 
 
 Online:
