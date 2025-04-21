@@ -11,7 +11,9 @@ Black Edition Industrial-Grade
 
 
 [Manual](https://seattlemakers.org/wp-content/uploads/2019/01/Janome-HD-1000-Manual.pdf) |
-[Video](https://www.youtube.com/watch?v=J7cC26B1ebE)
+[Video](https://www.youtube.com/watch?v=J7cC26B1ebE)|
+[Manufacturer Website] (https://www.janome.com/product/hd-1000-black-edition/)
+
 
 ### Juki Industrial DDL5550N7
 **Quantity:** 1
