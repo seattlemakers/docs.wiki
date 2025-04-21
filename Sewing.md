@@ -7,7 +7,8 @@
 
 Black Edition Industrial-Grade
 
-<img alt="Photo of Janome HD1000" src="https://janome.com/siteassets/products/machines/sewing/hd1000be/hd1000be-main.jpg" width="100"/>
+<img alt="Photo of Janome HD1000" src="https://www.janome.com/nitropack_static/BjITXZysbsCxaoQESuVFVSyvfwDagxPK/assets/images/optimized/rev-df50ecb/www.janome.com/wp-content/uploads/2024/10/hd1000be-main.jpg" width="100"/>
+
 
 [Manual](https://seattlemakers.org/wp-content/uploads/2019/01/Janome-HD-1000-Manual.pdf) |
 [Video](https://www.youtube.com/watch?v=J7cC26B1ebE)
