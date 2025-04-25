@@ -1,6 +1,10 @@
 > [!WARNING]
 > This is a conversion from <https://seattlemakers.org/wiki/sewing/>. Contents are pending review.
+
+
+
 ## Equipment
+
 
 ### Janome HD1000
 **Quantity:** 1
@@ -84,6 +88,8 @@ Can be used with:
 [Manual](https://www.brother-usa.com/products/se400) |
 [Video](https://www.bing.com/videos/search?q=se400+brother+video&docid=608033559780067946&mid=E291FCD8F19FD4C5D02BE291FCD8F19FD4C5D02B&view=detail&FORM=VIRE)
 
+
+
 ## Supplies
 * Notions and Tools, i.e. needles, pins, fabric-only scissors		
 * Large Cutting Mat		
@@ -93,3 +99,11 @@ Can be used with:
 * Lots of Fabric, FREE to use for your projects!
 * Needles for both Knitting and Crocheting		
 * Scrap yarn		
+
+<details open>
+
+<summary>
+
+## Certification
+</summary>
+</details>
