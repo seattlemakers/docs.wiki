@@ -79,7 +79,7 @@ Sewing & Embroidery
 
 Can be used with:
 
-[SophieSew](https://sophiesew.com/SS2/)
+[DEAD LINK - Original URL: https://sophiesew.com/SS2/]
 1.  save files to .dst format
 2.  drag files onto connected sewing machine drive
 
