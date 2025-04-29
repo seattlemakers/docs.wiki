@@ -1,0 +1,11 @@
+# Exclude local file URLs
+^file://
+
+# Exclude GitHub Edit links (they require authentication)
+^https://github\.com/[^/]+/[^/]+/edit/
+
+# Add patterns to exclude other problematic links
+# Each line should contain a single regex pattern
+# Examples:
+# ^https://example\.com/
+# \.pdf$
