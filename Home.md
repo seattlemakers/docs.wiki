@@ -1,28 +1,33 @@
-Welcome to the Seattle Makers Wiki!
+👋 Welcome to the **Seattle Makers Wiki**! This is your **community-driven resource** for everything related to the **tools, equipment, and spaces** at Seattle Makers. Whether you need a refresher on operating the laser cutter, want to learn about the electronics lab, or are looking for policies and procedures, you'll find it here. If you discover something missing or outdated, please **contribute** by updating the page or creating a new one – see [[Contributing]] for how to help!
 
-Here we strive to have up-to-date community-written pages that serve as guides to the equipment and spaces at Seattle Makers.
+## Membership & Access
+- [[Membership]]
+- [[Visitors And Guests]]
 
-Trying to remember how to set up a 3D print? We have a page for that! Want to know how to do something else, but there isn’t a page for it? Go learn how to do it, then create a new page on this wiki so others can learn it too!
+## Using the Space
+- [[Tools And Equipment]]
+- [[Certification And Training]]
+- [[Space Policies]]
 
-## Where to find what you need
-If you know which department you're looking for, start there:
+### Departments
+  - [[3D Printing]]
+  - [[CNC]]
+  - [[Ceramics]]
+  - [[Electronics]]
+  - [[Laser Cutting]]
+  - [[Metalworking]]
+  - [[Screen Printing]]
+  - [[Sewing]]
+  - [[Woodworking]]
 
-- [[3D Printing]]
-- [[CNC]]
-- [[Ceramics]]
-- [[Electronics]]
-- [[Laser Cutting]]
-- [[Metalworking]]
-- [[Screen Printing]]
-- [[Sewing]]
-- [[Woodworking]]
+## Support & Services
+- [[Services]]
+- [[Tool Donations]]
+- [[About And Contact]]
 
-Each is divided into four sections ([why?](https://diataxis.fr/)), depending on the kind of help you need:
-
--   [[Tutorials]] - learning-oriented experiences: e.g. _I want to learn how to safely make my first cut on the laser_
--   [[How-to guides|How-To]] - goal-oriented directions: e.g. _I need a recipe to cut and etch in the same design on the laser cutter_
--   [[Reference]] - information-oriented technical description: e.g. _I need technical details about what fits inside the laser cutter_  
--   [[Explanation]] - understanding-oriented discussion: e.g. _I want to understand the principles of how the laser focus works_
+## Policies & Organization
+- [[Privacy And Cookies]]
+- [[Refunds And Cancellations]]
 
 ## Contributing to the wiki
 We'd welcome your help in making our wiki awesome! See [[Contributing]] for details about how to get edit access, and structure your contributions.
