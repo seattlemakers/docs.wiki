@@ -144,63 +144,63 @@ We’re always updating our equipment, but below is a selection of the tools ava
 *   **Bed Size:** 30in x 30in
 *   **Max material thickness:** 2.5″
 *   **Max cut thickness:** Up to 2.5″ (depending on bit)
-*   **What it can do:** Engraving, sign making, furniture prototyping
-*   **Materials YES:** Wood (MDF, plywood, regular), Polycarbonate (special bit)
+*   **What it can do:** Engraving, sign making, furniture prototyping, intricate inlays.
+*   **Materials YES:** Wood (MDF, plywood, solid wood), Polycarbonate (special bit)
 *   **Materials NO:** Metal, glass
 *   **Certification:** [VCarve design class](https://seattlemakers.org/catalog#vcarve) AND [machine certification](https://seattlemakers.org/catalog#CNCcert) required for solo use.
-*   **File type:** .svg, .dxf
+*   **File type:** .svg, .dxf (Check VCarve compatibility)
 *   **Pricing:** Charged in 30-minute increments. Material/Consulting NOT included.
     *   Non-Members (We Do It For You): Quote available upon request
     *   Uncertified Members (Guided Use): $1.75 / minute
     *   Certified Members (Self-Serve): $0.50 / minute
 *   **Links:** [Buy time](https://seattlemakers.org/store/time-wood-mill/) | [Schedule time](https://seattlemakers.org/schedule/#woodCNC)
 
+**Note:** A larger CNC (4'x10') is being set up and will be available soon.
+
 ---
 
 ## Woodworking
 
+*Note: Tools marked with * require certification. Check the [calendar](https://seattlemakers.org/events/) for classes.*
+
 ### Saws
-*   Table Saw: SawStop 10″ Contractor Saw
-*   Miter Saw: Hitachi C 12RSH2 (12” Slide Compound)
-*   Bandsaw: Skil 3386 (9” Benchtop) & Craftsman 113.244501
-*   Jigsaw: Dewalt DCS 334 (Cordless)
-*   Circular Saw: Dewalt DWE575 (120V/15 Amp)
-*   Scroll Saw: Central Machinery (16″ variable speed)
-*   Planer: Dewalt DW735 (13″ Thickness, 15Amp)
-*   Cutoff Saw: Chicago Electric 41453 (6″)
-*   Double Cut Saw: Chicago Electric
+*   Table Saw*: SawStop 10″ Contractor Saw
+*   Miter Saw*: Festool KS120 EB (12” Slide Compound)
+*   Bandsaw (Floor)*: Laguna 18 bx (18”)
+*   Bandsaw (Benchtop)*: Sears/Craftsman (10”)
+*   Track Saw*: Festool
+*   Jigsaw*: Dewalt DCS 334 (Cordless)
+*   Circular Saw*: Dewalt DWE575
+*   Scroll Saw*: Central Machinery (16″ variable speed)
+*   Planer*: Dewalt DW735 (13″ Thickness, 15Amp)
+*   Jointer*: Jet JJ–6CSX (6″)
 
 ### Sanders
-*   Combo Sander: Bucktool BD4801 (4”x36” Belt/8” Disc)
-*   Belt Sander: Black & Decker DS321 (Handheld)
-*   Orbital Sander: Makita BO5030 (Handheld)
+*   Combo Sander*: Bucktool BD4801 (4”x36” Belt/8” Disc)
+*   Belt Sander (Handheld): Black & Decker DS321
+*   Random Orbital Sander: Makita BO5030
+*   Spindle/Belt Sander*: Rigid EB44243
 
 ### Drills
-*   Floor Drill Press: Grizzly G7947 (17”, 12 Speed)
-*   Table Top Drill Press: Central Machinery 10168 (10”, 12 Speed)
-*   Miniature Drill Press: Microlux (Variable speed, digital depth gauge)
-*   Dremel Stand/Drill Press: Dremel 220
+*   Floor Drill Press*: Grizzly G7947 (17”, 12 Speed)
+*   Table Top Drill Press*: Ryobi DP100 (10”, 5 Speed)
 *   Drill/Driver: Dewalt DCD791 (1/2″ cordless)
-*   Impact Drivers: Dewalt DCF887 (1/4″ cordless), Bosch Ps20 (1/4″ cordless)
-*   Corded Drill/Screwdriver: Black & Decker DR550 (1/2″ 7Amps)
+*   Impact Drivers: Dewalt DCF887 (1/4″ cordless)
 
 ### Rotary Tools
-*   Mini Lathe: Rikon 70-100 (12” length max)
+*   Lathe*: Rikon 70-100 (Mini)
 *   High-speed Rotary Tool: Dremel 4000 (Handheld)
-*   Router: Dewalt DWP611 (Handheld when not in table, 7Amps)
+*   Routers*: Dewalt DWP611 (Router table available)
 
 ### Other Equipment
-*   Kiln: Paragon Industries, LP (Estimated 6-8” inside)
-*   Hot Wire (Foam) Cutter: Proxxon Thermocut 37080 (Max thickness ~3-4”)
-*   Bench Grinders: Duracraft 60650 (Grinder/buffing), Central Machinery 43533 (Multipurpose)
-*   Angle Grinder: Chicago Electric 60372 (4 1/2″)
+*   Dust Collection: Oneida Gorilla Pro
+*   Bench Grinders: Duracraft 60650, Central Machinery 43533
+*   Angle Grinder*: Chicago Electric 60372 (4 1/2″)
 *   Staple Gun: Dewalt Multi Tacker
-*   Nail Gun: Porter Cable
-*   Multi Tool: Ridgid Jobmax, Chicago Electric
-*   Electric Engraver
-*   Air Brush / Engraver
-*   Cordless Screw Gun: Black and Decker BDCS20
-*   Safety Equipment and Hand Tools
+*   Nail Gun*: Porter Cable
+*   Multi Tool*: Ridgid Jobmax
+*   Safety Equipment (goggles, ear muffs, etc.)
+*   Assorted Hand Tools (Chisels, clamps, etc. - see Hand Tools section)
 
 ---
 
