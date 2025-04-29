@@ -3,7 +3,6 @@
 ## Membership & Access
 - [[Membership]]
 - [[Visitors And Guests]]
-- [[Seattle Makers Faqs]]
 
 ## Using the Space
 - [[Tools And Equipment]]
@@ -27,7 +26,6 @@
 - [[About And Contact]]
 
 ## Policies & Organization
-- [[Organizational Structure]]
 - [[Privacy And Cookies]]
 - [[Refunds And Cancellations]]
 
