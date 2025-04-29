@@ -1,14 +1,14 @@
 [[Home]]
 
 ## Membership & Access
-- [[membership]]
-- [[visitors-and-guests]]
-- [[seattle-makers-faqs]]
+- [[Membership]]
+- [[Visitors And Guests]]
+- [[Seattle Makers Faqs]]
 
 ## Using the Space
-- [[tools-and-equipment]]
-- [[certification-and-training]]
-- [[space-policies]]
+- [[Tools And Equipment]]
+- [[Certification And Training]]
+- [[Space Policies]]
 
 ### Departments
   - [[3D Printing]]
@@ -22,11 +22,12 @@
   - [[Woodworking]]
 
 ## Support & Services
-- [[services]]
-- [[tool-donations]]
-- [[about-and-contact]]
+- [[Services]]
+- [[Tool Donations]]
+- [[About And Contact]]
 
 ## Policies & Organization
-- [[privacy-and-cookies]]
-- [[refunds-and-cancellations]]
+- [[Organizational Structure]]
+- [[Privacy And Cookies]]
+- [[Refunds And Cancellations]]
 
