@@ -40,6 +40,6 @@ Online:
 
 ## Resources
 
-[Quick Guide to Screen Printing.pdf](https://github.com/user-attachments/files/19917854/Quick.Guide.to.Screen.Printing.pdf)
+[Quick Guide to Screen Printing PDF](https://github.com/user-attachments/files/19917854/Quick.Guide.to.Screen.Printing.pdf)
 
-[Step by Step Poster.pdf](https://github.com/user-attachments/files/19917855/Step.by.Step.Poster.pdf)
+[Step by Step Poster PDF](https://github.com/user-attachments/files/19917855/Step.by.Step.Poster.pdf)
