@@ -31,7 +31,7 @@ Seattle Makers is located at:
 
 ### Facilities
 - Our facility includes various workspaces and specialized equipment
-- Located in the Wallingford neighborhood of Seattle
+- Located in the Interbay neighborhood of Seattle
 - Accessible space designed for collaborative making
 
 ## Our Approach
@@ -71,3 +71,13 @@ We encourage you to visit Seattle Makers to see our space and meet our community
 - Attend a public event or meetup
 - Schedule a tour
 - Join us for a class or certification session
+
+### Directions
+- From 15th Ave W, take the W Dravus exit and turn west.
+- Then turn south on 16th Ave W.
+- The building is a 2-story building near the end of the street, with a parking lot just to the left.
+
+### Parking
+- Reserved parking is available on the north side of the building.
+- Additional street parking can be found in the immediate vicinity.
+![Parking Map](images/Interbay-Parking-Map.jpg)
