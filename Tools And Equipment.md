@@ -49,10 +49,10 @@ We welcome members bringing their own tools to the makerspace:
 - Tools must remain at the makerspace (inside, on the balcony, or in the parking lot)
 - We cannot lend tools for off-site use due to insurance and staffing limitations
 - Alternative local tool libraries are available:
-  - Phinney Ridge Neighborhood Association (Wallingford)
-  - Capitol Hill Tool Library
-  - Ballard Tool Library
-  - West Seattle Tool Library
+  - [Phinney Ridge Neighborhood Association](https://www.phinneycenter.org/tools/) (Wallingford)
+  - [Capitol Hill Tool Library](https://sustainablecapitolhill.org/tool-library/)
+  - [Ballard Tool Library](https://sustainableballard.org/programs/ballard-tool-library/) ([http://www.ballardtoollibrary.org/](http://www.ballardtoollibrary.org/))
+  - [West Seattle Tool Library](https://wstoollibrary.org/)
 
 ## Damage Policy
 
