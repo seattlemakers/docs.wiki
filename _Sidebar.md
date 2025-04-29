@@ -1,3 +1,5 @@
+[[Home]]
+
 ## Departments
 - [[3D Printing]]
 - [[CNC]]
