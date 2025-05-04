@@ -11,29 +11,19 @@
 |  2 | Brother ST531HD  |   |Garments, Basics   | [Manual](https://github.com/seattlemakers/docs/blob/22c48d0b665f965e9f50f19cd8ba59736881175e/machine%20manuals/sewing/Brother%20ST531HD%20x39.pdf)  |   |  [Brother](https://www.brother-usa.com/products/st531hd)|  |   |   |
 |   3|  Brother ST531HD |   |Garments, Basics   | [Manual](https://github.com/seattlemakers/docs/blob/22c48d0b665f965e9f50f19cd8ba59736881175e/machine%20manuals/sewing/Brother%20ST531HD%20x39.pdf)  |   |  [Brother](https://www.brother-usa.com/products/st531hd)|  |   |   |
 |   4|   Brother SE600|   | Embroidery  |   |   |   |
-|   5| Brother CS-6000i  |   | Garments, Basics  |   |   |   |
+|   5| Brother CS-6000i  |   | Garments, Basics  | [Manual](https://github.com/seattlemakers/docs/blob/38b0a30572c23bf5936b07c2f4badfae35331d78/machine%20manuals/sewing/Brother%20CS-6000i.pdf)  |   |   |
 |   6| Brother SE600  |   |Embroidery   |   |   |   |
 |   7| no machine with this number  |   |   |   |   |   |
 |   8|  Janome HD-1000 (white) |   |Garments, Basics   |   |   |   |
-|   9|  Janome HD-1000BE (black) |   | Heavier Garments, Basics   |   |   |   | |
+|   9|  Janome HD-1000BE (black) | <img alt="Photo of Janome HD1000" src="https://www.janome.com/nitropack_static/BjITXZysbsCxaoQESuVFVSyvfwDagxPK/assets/images/optimized/rev-df50ecb/www.janome.com/wp-content/uploads/2024/10/hd1000be-main.jpg" width="100"/>  | Heavier Garments, Basics   | [Manual](https://seattlemakers.org/wp-content/uploads/2019/01/Janome-HD-1000-Manual.pdf)  |[Video](https://www.youtube.com/watch?v=tGGkKPZ4w-s)   | [Manufacturer Website](https://www.janome.com/product/hd-1000-black-edition/)|
 | 10| Speedylock White Differential 1800|   |Serger   |   |   |   ||
-|   11|  Juki DDL-5550N |   |Industrial   |   |   |   | |
+|   11|  Juki DDL-5550N | ![](https://m.media-amazon.com/images/I/51KLCUvhxXL.jpg)  |Industrial   |   |   |   | |
 | 12| Atlas AT-810 (post-bed)|   |Indstrial, Leather Shoes   |   |   |   ||
 |   11|  Janome CoverPro 1000CP |   | Coverstitch   |   |   |   | |
 | 13| Yamata FY5318|   |Industrial   |   |   |   ||
 
 
-### Janome HD1000
-**Quantity:** 1
 
-Black Edition Industrial-Grade
-
-<img alt="Photo of Janome HD1000" src="https://www.janome.com/nitropack_static/BjITXZysbsCxaoQESuVFVSyvfwDagxPK/assets/images/optimized/rev-df50ecb/www.janome.com/wp-content/uploads/2024/10/hd1000be-main.jpg" width="100"/>
-
-
-[Manual](https://seattlemakers.org/wp-content/uploads/2019/01/Janome-HD-1000-Manual.pdf) |
-[Video](https://www.youtube.com/watch?v=J7cC26B1ebE)|
-[Manufacturer Website](https://www.janome.com/product/hd-1000-black-edition/)
 
 
 ### Juki Industrial DDL5550N7
