@@ -7,9 +7,9 @@
 
 |  Machine Number | Model  | Photo  | Best Use  | Manual  | Video  | Manufacturer Info   |
 | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
-|1   | Brother ST531HD  |   | Garments, Basics  |   |   |   |
-|  2 | Brother ST531HD  |   |Garments, Basics   |   |   |   |
-|   3|  Brother ST531HD |   |Garments, Basics   |   |   |   |
+|1   | Brother ST531HD  |   | Garments, Basics  | [Manual](https://github.com/seattlemakers/docs/blob/22c48d0b665f965e9f50f19cd8ba59736881175e/machine%20manuals/sewing/Brother%20ST531HD%20x39.pdf)  |   |  [Brother](https://www.brother-usa.com/products/st531hd)|
+|  2 | Brother ST531HD  |   |Garments, Basics   | [Manual](https://github.com/seattlemakers/docs/blob/22c48d0b665f965e9f50f19cd8ba59736881175e/machine%20manuals/sewing/Brother%20ST531HD%20x39.pdf)  |   |  [Brother](https://www.brother-usa.com/products/st531hd)|  |   |   |
+|   3|  Brother ST531HD |   |Garments, Basics   | [Manual](https://github.com/seattlemakers/docs/blob/22c48d0b665f965e9f50f19cd8ba59736881175e/machine%20manuals/sewing/Brother%20ST531HD%20x39.pdf)  |   |  [Brother](https://www.brother-usa.com/products/st531hd)|  |   |   |
 |   4|   Brother SE600|   | Embroidery  |   |   |   |
 |   5| Brother CS-6000i  |   | Garments, Basics  |   |   |   |
 |   6| Brother SE600  |   |Embroidery   |   |   |   |
