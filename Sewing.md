@@ -1,13 +1,14 @@
-> [!WARNING]
+> [!IMPORTANT]
 > This is a conversion from <https://seattlemakers.org/wiki/sewing/>. Contents are pending review.
 
-
+> [!WARNING]
+> All sewing machines require certification and instruction before use, especially industrial machines. See course catalog online for upcoming classes.
 
 ## Equipment
 
 |  Machine Number | Model  | Photo  | Best Use  | Manual  | Video  | Manufacturer Info   |
 | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
-|1   | Brother ST531HD  |   | Garments, Basics  | [Manual](https://github.com/seattlemakers/docs/blob/22c48d0b665f965e9f50f19cd8ba59736881175e/machine%20manuals/sewing/Brother%20ST531HD%20x39.pdf)  |   |  [Brother](https://www.brother-usa.com/products/st531hd)|
+|1   | Brother ST531HD  |   | Garments, Basics  | [Manual](https://github.com/seattlemakers/docs/blob/22c48d0b665f965e9f50f19cd8ba59736881175e/machine%20manuals/sewing/Brother%20ST531HD%20x39.pdf)  | [Video](https://www.youtube.com/watch?v=uzXathnIbE4)  |  [Brother](https://www.brother-usa.com/products/st531hd)|
 |  2 | Brother ST531HD  |   |Garments, Basics   | [Manual](https://github.com/seattlemakers/docs/blob/22c48d0b665f965e9f50f19cd8ba59736881175e/machine%20manuals/sewing/Brother%20ST531HD%20x39.pdf)  |   |  [Brother](https://www.brother-usa.com/products/st531hd)|  |   |   |
 |   3|  Brother ST531HD |   |Garments, Basics   | [Manual](https://github.com/seattlemakers/docs/blob/22c48d0b665f965e9f50f19cd8ba59736881175e/machine%20manuals/sewing/Brother%20ST531HD%20x39.pdf)  |   |  [Brother](https://www.brother-usa.com/products/st531hd)|  |   |   |
 |   4|   Brother SE600|   | Embroidery  |   |   |   |
@@ -17,7 +18,7 @@
 |   8|  Janome HD-1000 (white) |   |Garments, Basics   |   |   |   |
 |   9|  Janome HD-1000BE (black) | <img alt="Photo of Janome HD1000" src="https://www.janome.com/nitropack_static/BjITXZysbsCxaoQESuVFVSyvfwDagxPK/assets/images/optimized/rev-df50ecb/www.janome.com/wp-content/uploads/2024/10/hd1000be-main.jpg" width="100"/>  | Heavier Garments, Basics   | [Manual](https://seattlemakers.org/wp-content/uploads/2019/01/Janome-HD-1000-Manual.pdf)  |[Video](https://www.youtube.com/watch?v=tGGkKPZ4w-s)   | [Manufacturer Website](https://www.janome.com/product/hd-1000-black-edition/)|
 | 10| Speedylock White Differential 1800|   |Serger   |   |   |   ||
-|   11|  Juki DDL-5550N | ![](https://m.media-amazon.com/images/I/51KLCUvhxXL.jpg)  |Industrial   |   |   |   | |
+|   11|  Juki DDL-5550N | ![](https://m.media-amazon.com/images/I/51KLCUvhxXL.jpg)  |Industrial   |  [Manual](https://seattlemakers.org/wp-content/uploads/2019/01/Juki-Industrial-DDL5550N7-Manual.pdf), [Parts List](https://www.juki.co.jp/industrial_j/download_j/manual_j/ddl5550n/ddl5550n/menu/pdf/partslist.pdf) |[Video](https://www.youtube.com/watch?v=2PJII-fOnp4) |   |   | |
 | 12| Atlas AT-810 (post-bed)|   |Indstrial, Leather Shoes   |   |   |   ||
 |   11|  Janome CoverPro 1000CP |   | Coverstitch   |   |   |   | |
 | 13| Yamata FY5318|   |Industrial   |   |   |   ||
@@ -26,27 +27,13 @@
 
 
 
-### Juki Industrial DDL5550N7
-**Quantity:** 1
 
-Industrial sewing machine. Requires training prior to use (CURRENTLY NOT WORKING)
 
-<!-- TODO: Broken Link -->
-<img alt="Photo of Jiki Industrial DDL5550N7" src="https://www.juki.co.jp/industrial_j/common/image/product_images/ddl5550n7.jpg" width="100"/>
 
-[Manual](https://seattlemakers.org/wp-content/uploads/2019/01/Juki-Industrial-DDL5550N7-Manual.pdf) |
-[Video](https://www.youtube.com/watch?v=2PJII-fOnp4)
 
-### Brother “Strong and Tough” Sewing Machine ST531HD
-**Quantity:** 4
 
-Basic sewing machine. Can sew free motion, fun stitches, zippers, and buttonholes.
 
-<!-- TODO: Broken Link -->
-<img alt="Photo of Brother &quot;Strong and Tough&quot;" src="https://cdn.shopify.com/s/files/1/0248/5164/4465/products/57_4ce1e519-71f5-4ad0-a5c1-faf1f2c772d5.jpg?v=1579583243" width="100"/>
 
-[Manual](https://seattlemakers.org/wp-content/uploads/2019/01/Brother-ST531HD-Manual.pdf) |
-[Video](https://www.youtube.com/watch?v=UC4ci-t5M60)
 
 ### Janome Cover Pro1000CP
 **Quantity:** 1
