@@ -1,5 +1,5 @@
 > [!WARNING]
-> This is a conversion from <https://seattlemakers.org/wiki/light-tent>. Contents are pending review.
+For more information, search for "Emart 16x16 inch lighting photography studio box" online. This is a conversion from <https://seattlemakers.org/wiki/light-tent>. Contents are pending review.
 
 ## Emart-16-x-16-inch Light Tent
 

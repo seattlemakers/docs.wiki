@@ -16,7 +16,7 @@
 |   6| Brother SE600  |   |Embroidery   |   |   |   |
 |   7| no machine with this number  |   |   |   |   |   |
 |   8|  Janome HD-1000 (white) |   |Garments, Basics   |   |   |   |
-|   9|  Janome HD-1000BE (black) | <img alt="Photo of Janome HD1000" src="https://www.janome.com/nitropack_static/BjITXZysbsCxaoQESuVFVSyvfwDagxPK/assets/images/optimized/rev-df50ecb/www.janome.com/wp-content/uploads/2024/10/hd1000be-main.jpg" width="100"/>  | Heavier Garments, Basics   | [Manual](https://seattlemakers.org/wp-content/uploads/2019/01/Janome-HD-1000-Manual.pdf)  |[Video](https://www.youtube.com/watch?v=tGGkKPZ4w-s)   | [Manufacturer Website](https://www.janome.com/product/hd-1000-black-edition/)|
+|   9|  Janome HD-1000BE (black) | <img alt="Photo of Janome HD1000" src="https://www.janome.com/nitropack_static/BjITXZysbsCxaoQESuVFVSyvfwDagxPK/assets/images/optimized/rev-df50ecb/www.janome.com/wp-content/uploads/2024/10/hd1000be-main.jpg" width="100"/>  | Heavier Garments, Basics   | [Manual](https://seattlemakers.org/wp-content/uploads/2019/01/Janome-HD-1000-Manual.pdf)  |   | [Manufacturer Website](https://www.janome.com/product/hd-1000-black-edition/)|
 | 10| Speedylock White Differential 1800|   |Serger   |   |   |   ||
 |   11|  Juki DDL-5550N | ![](https://m.media-amazon.com/images/I/51KLCUvhxXL.jpg)  |Industrial   |  [Manual](https://seattlemakers.org/wp-content/uploads/2019/01/Juki-Industrial-DDL5550N7-Manual.pdf), [Parts List](https://www.juki.co.jp/industrial_j/download_j/manual_j/ddl5550n/ddl5550n/menu/pdf/partslist.pdf) |[Video](https://www.youtube.com/watch?v=2PJII-fOnp4) |   |   | |
 | 12| Atlas AT-810 (post-bed)|   |Indstrial, Leather Shoes   |   |   |   ||
@@ -40,10 +40,7 @@
 
 Cover stitch machine
 
-<img alt="Photo of Janome Cover Pro1000CP" src="https://janome.com/siteassets/products/machines/sergers/coverpro-1000cpx/coverpro-1000cpx-main.jpg" width="100"/>
-
-[Manual](https://seattlemakers.org/wp-content/uploads/2019/01/Janome-Cover-Pro-1000CP-Manual.pdf) |
-[Video](https://www.youtube.com/watch?v=tGGkKPZ4w-s)
+[Manual](https://seattlemakers.org/wp-content/uploads/2019/01/Janome-Cover-Pro-1000CP-Manual.pdf)
 
 ### White Speedylock Differential 1800
 **Quantity:** 1
@@ -52,19 +49,14 @@ Serger
 
 <!-- TODO: No photo -->
 
-[Manual](https://seattlemakers.org/wp-content/uploads/2019/01/Speedylock-Differential-1600-Manual.pdf) |
-[Video](https://www.youtube.com/watch?v=yVoWp57jTas)
+[Manual](https://seattlemakers.org/wp-content/uploads/2019/01/Speedylock-Differential-1600-Manual.pdf)
 
 ### Brother CS-6000I
 **Quantity:** 1
 
 Sewing and quilting machine
 
-<!-- TODO: Broken Link -->
-<img alt="Photo of Brother CS-6000I" src="https://www.brother-usa.com/-/media/brother/product-catalog-media/images/2019/04/25/19/41/cs6000i_front.png" width="100"/>
-
-[Manual](https://seattlemakers.org/wp-content/uploads/2019/01/Brother-CS-6000i-Manual.pdf) |
-[Video](https://www.youtube.com/watch?v=gGJsSltHnVE)
+[Manual](https://seattlemakers.org/wp-content/uploads/2019/01/Brother-CS-6000i-Manual.pdf)
 
 ### Brother Embroidery
 **Quantity:** 1
@@ -73,14 +65,10 @@ Sewing & Embroidery
 
 Can be used with:
 
-[DEAD LINK - Original URL: https://sophiesew.com/SS2/]
 1.  save files to .dst format
 2.  drag files onto connected sewing machine drive
 
-<img alt="Photo of Brother Embroidery" src="https://www.brother-usa.com/-/media/brother/product-catalog-media/images/2019/01/09/20/56/se400_front.png?h=423&hash=73E20A0C8AD8BA1CD4DF2EC7B9E83440" width="100"/>
-
-[Manual](https://www.brother-usa.com/products/se400) |
-[Video](https://www.bing.com/videos/search?q=se400+brother+video&docid=608033559780067946&mid=E291FCD8F19FD4C5D02BE291FCD8F19FD4C5D02B&view=detail&FORM=VIRE)
+[Manual](https://www.brother-usa.com/products/se400)
 
 
 

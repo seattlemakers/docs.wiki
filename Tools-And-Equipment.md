@@ -354,7 +354,7 @@ We welcome members bringing their own tools to the makerspace:
 - Alternative local tool libraries are available:
   - [Phinney Ridge Neighborhood Association](https://www.phinneycenter.org/tools/) (Wallingford)
   - [Capitol Hill Tool Library](https://sustainablecapitolhill.org/tool-library/)
-  - [Ballard Tool Library](https://sustainableballard.org/programs/ballard-tool-library/) ([http://www.ballardtoollibrary.org/](http://www.ballardtoollibrary.org/))
+  - [Ballard Tool Library](https://sustainableballard.org/programs/ballard-tool-library/)
   - [West Seattle Tool Library](https://wstoollibrary.org/)
 
 ---
