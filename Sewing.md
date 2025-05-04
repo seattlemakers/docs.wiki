@@ -5,6 +5,23 @@
 
 ## Equipment
 
+|  Machine Number | Model  | Photo  | Best Use  | Manual  | Video  | Manufacturer Info   |
+| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
+|1   | Brother ST531HD  |   | Garments, Basics  |   |   |   |
+|  2 | Brother ST531HD  |   |Garments, Basics   |   |   |   |
+|   3|  Brother ST531HD |   |Garments, Basics   |   |   |   |
+|   4|   Brother SE600|   | Embroidery  |   |   |   |
+|   5| Brother CS-6000i  |   | Garments, Basics  |   |   |   |
+|   6| Brother SE600  |   |Embroidery   |   |   |   |
+|   7| no machine with this number  |   |   |   |   |   |
+|   8|  Janome HD-1000 (white) |   |Garments, Basics   |   |   |   |
+|   9|  Janome HD-1000BE (black) |   | Heavier Garments, Basics   |   |   |   | |
+| 10| Speedylock White Differential 1800|   |Serger   |   |   |   ||
+|   11|  Juki DDL-5550N |   |Industrial   |   |   |   | |
+| 12| Atlas AT-810 (post-bed)|   |Indstrial, Leather Shoes   |   |   |   ||
+|   11|  Janome CoverPro 1000CP |   | Coverstitch   |   |   |   | |
+| 13| Yamata FY5318|   |Industrial   |   |   |   ||
+
 
 ### Janome HD1000
 **Quantity:** 1
