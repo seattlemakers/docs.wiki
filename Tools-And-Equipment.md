@@ -268,7 +268,7 @@ We’re always updating our equipment, but below is a selection of the tools ava
 *   Heavy Duty: Juki DDL-5550 (Industrial Straight Stitch), Atlas AT-810 (Post Bed for leather)
 *   Coverstitch: Janome Cover Pro1000CP
 *   Serger: White speedylock differential 1800
-*   Standard: Brother “Strong and Tough” ST531HD (x4)
+*   Standard: Brother “Strong and Tough” ST531HD (x3)
 *   Sewing/Quilting: Brother CS-6000I
 *   Embroidery/Sewing: Brother SE600
 
@@ -280,7 +280,7 @@ We’re always updating our equipment, but below is a selection of the tools ava
 *   Sewing scissors
 *   Straight pins, pin cushion, safety pins
 *   Measuring tape
-*   Thread snippers (x2)
+*   Thread snippers
 
 **Note:** Members need to provide their own sewing notions and fabric.
 
