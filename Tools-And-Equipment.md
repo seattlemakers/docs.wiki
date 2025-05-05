@@ -7,15 +7,15 @@ We’re always updating our equipment, but below is a selection of the tools ava
 ## Available Equipment Categories
 
 *   [Hand Tools](#hand-tools)
-*   [Laser Cutters](#laser-cutters) - [Laser Cutting Department](Laser%20Cutting.md)
-*   [3D Printers (FDM)](#3d-printers-fdm) - [3D Printing Department](3D%20Printing.md)
-*   [SLA Printer (Resin)](#sla-printer-resin) - [3D Printing Department](3D%20Printing.md)
-*   [Screen Printing](#screen-printing) - [Screen Printing Department](Screen%20Printing.md)
-*   [Metal CNC Mill](#metal-cnc-mill) - [CNC Department](CNC.md)
-*   [Wood CNC Router](#wood-cnc-router) - [CNC Department](CNC.md) | [Shapeoko Guide](Shapeoko-Cnc-Router.md)
+*   [Laser Cutters](#laser-cutters) - [Laser Cutting Department](Laser-Cutting)
+*   [3D Printers (FDM)](#3d-printers-fdm) - [3D Printing Department](3D-Printing)
+*   [SLA Printer (Resin)](#sla-printer-resin) - [3D Printing Department](3D-Printing)
+*   [Screen Printing](#screen-printing) - [Screen Printing Department](Screen-Printing)
+*   [Metal CNC Mill](#metal-cnc-mill) - [CNC Department](CNC)
+*   [Wood CNC Router](#wood-cnc-router) - [CNC Department](CNC) | [Shapeoko Guide](Shapeoko-Cnc-Router)
 *   [Woodworking](#woodworking)
-*   [Electronics](#electronics) - [Electronics Department](Electronics.md)
-*   [Sewing](#sewing) - [Sewing Department](Sewing.md)
+*   [Electronics](#electronics) - [Electronics Department](Electronics)
+*   [Sewing](#sewing) - [Sewing Department](Sewing)
 *   [Classroom](#classroom)
 
 ---
@@ -47,7 +47,7 @@ We’re always updating our equipment, but below is a selection of the tools ava
 
 ## Laser Cutters
 
-> For more details and tutorials, visit the [Laser Cutting Department](Laser%20Cutting.md).
+> For more details and tutorials, visit the [Laser Cutting Department](Laser-Cutting).
 
 *   **Make & model:** (2) Black Cat Labs, 90 Watt CO2 Laser
 *   **Max material size:** 20.75″x33.75″ (53cm x 86cm)
@@ -74,7 +74,7 @@ We’re always updating our equipment, but below is a selection of the tools ava
 
 ## 3D Printers (FDM)
 
-> For more details and tutorials, visit the [3D Printing Department](3D%20Printing.md).
+> For more details and tutorials, visit the [3D Printing Department](3D-Printing).
 
 ### Prusa MK3S (x2)
 *   **Nozzle:** 0.4 mm (0.25mm and 0.6mm available)
@@ -132,7 +132,7 @@ We’re always updating our equipment, but below is a selection of the tools ava
 
 ## Metal CNC Mill
 
-> For more details and tutorials, visit the [CNC Department](CNC.md).
+> For more details and tutorials, visit the [CNC Department](CNC).
 
 *   **Make & model:** Taig 2018CR CNC mill
 *   **Specs:** Gecko G540 drivers, LinuxCNC control box
@@ -278,7 +278,7 @@ We’re always updating our equipment, but below is a selection of the tools ava
 
 ## Sewing
 
-> For detailed machine guides and tutorials, visit the [Sewing Department](Sewing.md).
+> For detailed machine guides and tutorials, visit the [Sewing Department](Sewing).
 
 ### Sewing Machines
 *   Heavy Duty: Juki DDL-5550 (Industrial Straight Stitch), Atlas AT-810 (Post Bed for leather)
@@ -333,11 +333,11 @@ We’re always updating our equipment, but below is a selection of the tools ava
 
 *   **Free Equipment:** Most hand tools, woodworking machines (except CNC), electronics equipment, sewing machines, classroom resources.
 *   **Pay-Per-Use Equipment:**
-    *   Laser Cutters (per minute, see [Laser Cutters](#laser-cutters) | [Department Page](Laser%20Cutting.md))
-    *   3D Printers (FDM) (per 30 min, see [3D Printers (FDM)](#3d-printers-fdm) | [Department Page](3D%20Printing.md))
-    *   SLA Printer (Resin) (per mL, see [SLA Printer (Resin)](#sla-printer-resin) | [Department Page](3D%20Printing.md))
-    *   Metal CNC Mill (per minute, see [Metal CNC Mill](#metal-cnc-mill) | [Department Page](CNC.md))
-    *   Wood CNC Router (per minute, see [Wood CNC Router](#wood-cnc-router) | [Department Page](CNC.md))
+    *   Laser Cutters (per minute, see [Laser Cutters](#laser-cutters) | [Department Page](Laser-Cutting))
+    *   3D Printers (FDM) (per 30 min, see [3D Printers (FDM)](#3d-printers-fdm) | [Department Page](3D-Printing))
+    *   SLA Printer (Resin) (per mL, see [SLA Printer (Resin)](#sla-printer-resin) | [Department Page](3D-Printing))
+    *   Metal CNC Mill (per minute, see [Metal CNC Mill](#metal-cnc-mill) | [Department Page](CNC))
+    *   Wood CNC Router (per minute, see [Wood CNC Router](#wood-cnc-router) | [Department Page](CNC))
     *   Vinyl Cutter *(Pricing details not specified in source)*
 
 ---
@@ -346,12 +346,12 @@ We’re always updating our equipment, but below is a selection of the tools ava
 
 Some tools require certification for unsupervised use:
 
-*   **Laser Cutters:** [Certification Required](https://seattlemakers.org/catalog#lasercert) | [Department Page](Laser%20Cutting.md)
-*   **3D Printers (FDM):** [Certification Required](https://seattlemakers.org/catalog#3dcert) | [Department Page](3D%20Printing.md)
-*   **SLA Printer (Resin):** Certification required for guided use (coming soon). [3D Printer cert](https://seattlemakers.org/catalog#3dcert) is prerequisite. | [Department Page](3D%20Printing.md)
-*   **Screen Printing:** [Certification Required](https://seattlemakers.org/catalog#screenprintcert) | [Department Page](Screen%20Printing.md) *(Note: Link needs verification)*
-*   **Metal CNC Mill:** Certification not currently offered. | [Department Page](CNC.md)
-*   **Wood CNC Router:** [VCarve class](https://seattlemakers.org/catalog#vcarve) AND [machine certification](https://seattlemakers.org/catalog#CNCcert) required. | [Department Page](CNC.md)
+*   **Laser Cutters:** [Certification Required](https://seattlemakers.org/catalog#lasercert) | [Department Page](Laser-Cutting)
+*   **3D Printers (FDM):** [Certification Required](https://seattlemakers.org/catalog#3dcert) | [Department Page](3D-Printing)
+*   **SLA Printer (Resin):** Certification required for guided use (coming soon). [3D Printer cert](https://seattlemakers.org/catalog#3dcert) is prerequisite. | [Department Page](3D-Printing)
+*   **Screen Printing:** [Certification Required](https://seattlemakers.org/catalog#screenprintcert) | [Department Page](Screen-Printing) *(Note: Link needs verification)*
+*   **Metal CNC Mill:** Certification not currently offered. | [Department Page](CNC)
+*   **Wood CNC Router:** [VCarve class](https://seattlemakers.org/catalog#vcarve) AND [machine certification](https://seattlemakers.org/catalog#CNCcert) required. | [Department Page](CNC)
 *   **Band Saw:** Safety training required.
 
 Check the [Seattle Makers Catalog](https://seattlemakers.org/catalog) or calendar for course dates and details.
