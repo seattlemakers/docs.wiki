@@ -7,20 +7,22 @@ We’re always updating our equipment, but below is a selection of the tools ava
 ## Available Equipment Categories
 
 *   [Hand Tools](#hand-tools)
-*   [Laser Cutters](#laser-cutters)
-*   [3D Printers (FDM)](#3d-printers-fdm)
-*   [SLA Printer (Resin)](#sla-printer-resin)
-*   [Screen Printing](#screen-printing)
-*   [Metal CNC Mill](#metal-cnc-mill)
-*   [Wood CNC Router](#wood-cnc-router)
+*   [Laser Cutters](#laser-cutters) - [Laser Cutting Department](Laser%20Cutting.md)
+*   [3D Printers (FDM)](#3d-printers-fdm) - [3D Printing Department](3D%20Printing.md)
+*   [SLA Printer (Resin)](#sla-printer-resin) - [3D Printing Department](3D%20Printing.md)
+*   [Screen Printing](#screen-printing) - [Screen Printing Department](Screen%20Printing.md)
+*   [Metal CNC Mill](#metal-cnc-mill) - [CNC Department](CNC.md)
+*   [Wood CNC Router](#wood-cnc-router) - [CNC Department](CNC.md) | [Shapeoko Guide](Shapeoko-Cnc-Router.md)
 *   [Woodworking](#woodworking)
-*   [Electronics](#electronics)
-*   [Sewing](#sewing)
+*   [Electronics](#electronics) - [Electronics Department](Electronics.md)
+*   [Sewing](#sewing) - [Sewing Department](Sewing.md)
 *   [Classroom](#classroom)
 
 ---
 
 ## Hand Tools
+
+> These tools are available for all certified members to use.
 
 ### General Tools
 *   Screwdrivers
@@ -44,6 +46,8 @@ We’re always updating our equipment, but below is a selection of the tools ava
 ---
 
 ## Laser Cutters
+
+> For more details and tutorials, visit the [Laser Cutting Department](Laser%20Cutting.md).
 
 *   **Make & model:** (2) Black Cat Labs, 90 Watt CO2 Laser
 *   **Max material size:** 20.75″x33.75″ (53cm x 86cm)
@@ -70,6 +74,8 @@ We’re always updating our equipment, but below is a selection of the tools ava
 
 ## 3D Printers (FDM)
 
+> For more details and tutorials, visit the [3D Printing Department](3D%20Printing.md).
+
 ### Prusa MK3S (x2)
 *   **Nozzle:** 0.4 mm (0.25mm and 0.6mm available)
 *   **Build Size:** 25 x 21 x 21 cm (9.84 x 8.3 x 8.3 in)
@@ -92,6 +98,8 @@ We’re always updating our equipment, but below is a selection of the tools ava
 ---
 
 ## SLA Printer (Resin)
+
+> For more details and tutorials, visit the [3D Printing Department](3D%20Printing.md).
 
 *   **Make & model:** (1) Elegoo Mars 2 (Masked Stereolithographic)
 *   **Build Size:** 129mm x 80mm x 150mm (5.08in x 3.15in x 5.90in)
@@ -123,6 +131,8 @@ We’re always updating our equipment, but below is a selection of the tools ava
 ---
 
 ## Metal CNC Mill
+
+> For more details and tutorials, visit the [CNC Department](CNC.md).
 
 *   **Make & model:** Taig 2018CR CNC mill
 *   **Specs:** Gecko G540 drivers, LinuxCNC control box
@@ -160,6 +170,8 @@ We’re always updating our equipment, but below is a selection of the tools ava
 ---
 
 ## Woodworking
+
+> For classes and safety information, check the [event calendar](https://seattlemakers.org/events/).
 
 *Note: Tools marked with * require certification. Check the [calendar](https://seattlemakers.org/events/) for classes.*
 
@@ -205,6 +217,8 @@ We’re always updating our equipment, but below is a selection of the tools ava
 ---
 
 ## Electronics
+
+> For tutorials and pricing details, visit the [Electronics Department](Electronics.md).
 
 ### Machines
 *   PCB Mill
@@ -264,6 +278,8 @@ We’re always updating our equipment, but below is a selection of the tools ava
 
 ## Sewing
 
+> For detailed machine guides and tutorials, visit the [Sewing Department](Sewing.md).
+
 ### Sewing Machines
 *   Heavy Duty: Juki DDL-5550 (Industrial Straight Stitch), Atlas AT-810 (Post Bed for leather)
 *   Coverstitch: Janome Cover Pro1000CP
@@ -287,6 +303,8 @@ We’re always updating our equipment, but below is a selection of the tools ava
 ---
 
 ## Classroom
+
+> For booking the classroom or events, visit the [Seattle Makers Calendar](https://seattlemakers.org/events/).
 
 *   (6) desks with (12) chairs
 *   Display TV (65″ screen) with HDMI cable
@@ -315,11 +333,11 @@ We’re always updating our equipment, but below is a selection of the tools ava
 
 *   **Free Equipment:** Most hand tools, woodworking machines (except CNC), electronics equipment, sewing machines, classroom resources.
 *   **Pay-Per-Use Equipment:**
-    *   Laser Cutters (per minute, see [Laser Cutters](#laser-cutters))
-    *   3D Printers (FDM) (per 30 min, see [3D Printers (FDM)](#3d-printers-fdm))
-    *   SLA Printer (Resin) (per mL, see [SLA Printer (Resin)](#sla-printer-resin))
-    *   Metal CNC Mill (per minute, see [Metal CNC Mill](#metal-cnc-mill))
-    *   Wood CNC Router (per minute, see [Wood CNC Router](#wood-cnc-router))
+    *   Laser Cutters (per minute, see [Laser Cutters](#laser-cutters) | [Department Page](Laser%20Cutting.md))
+    *   3D Printers (FDM) (per 30 min, see [3D Printers (FDM)](#3d-printers-fdm) | [Department Page](3D%20Printing.md))
+    *   SLA Printer (Resin) (per mL, see [SLA Printer (Resin)](#sla-printer-resin) | [Department Page](3D%20Printing.md))
+    *   Metal CNC Mill (per minute, see [Metal CNC Mill](#metal-cnc-mill) | [Department Page](CNC.md))
+    *   Wood CNC Router (per minute, see [Wood CNC Router](#wood-cnc-router) | [Department Page](CNC.md))
     *   Vinyl Cutter *(Pricing details not specified in source)*
 
 ---
@@ -328,12 +346,12 @@ We’re always updating our equipment, but below is a selection of the tools ava
 
 Some tools require certification for unsupervised use:
 
-*   **Laser Cutters:** [Certification Required](https://seattlemakers.org/catalog#lasercert)
-*   **3D Printers (FDM):** [Certification Required](https://seattlemakers.org/catalog#3dcert)
-*   **SLA Printer (Resin):** Certification required for guided use (coming soon). [3D Printer cert](https://seattlemakers.org/catalog#3dcert) is prerequisite.
-*   **Screen Printing:** [Certification Required](https://seattlemakers.org/catalog#screenprintcert) *(Note: Link needs verification)*
-*   **Metal CNC Mill:** Certification not currently offered.
-*   **Wood CNC Router:** [VCarve class](https://seattlemakers.org/catalog#vcarve) AND [machine certification](https://seattlemakers.org/catalog#CNCcert) required.
+*   **Laser Cutters:** [Certification Required](https://seattlemakers.org/catalog#lasercert) | [Department Page](Laser%20Cutting.md)
+*   **3D Printers (FDM):** [Certification Required](https://seattlemakers.org/catalog#3dcert) | [Department Page](3D%20Printing.md)
+*   **SLA Printer (Resin):** Certification required for guided use (coming soon). [3D Printer cert](https://seattlemakers.org/catalog#3dcert) is prerequisite. | [Department Page](3D%20Printing.md)
+*   **Screen Printing:** [Certification Required](https://seattlemakers.org/catalog#screenprintcert) | [Department Page](Screen%20Printing.md) *(Note: Link needs verification)*
+*   **Metal CNC Mill:** Certification not currently offered. | [Department Page](CNC.md)
+*   **Wood CNC Router:** [VCarve class](https://seattlemakers.org/catalog#vcarve) AND [machine certification](https://seattlemakers.org/catalog#CNCcert) required. | [Department Page](CNC.md)
 *   **Band Saw:** Safety training required.
 
 Check the [Seattle Makers Catalog](https://seattlemakers.org/catalog) or calendar for course dates and details.
