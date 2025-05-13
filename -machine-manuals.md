@@ -1,1 +1,0 @@
-Machine manuals for Seattle Makerspace
