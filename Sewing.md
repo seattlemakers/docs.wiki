@@ -21,7 +21,7 @@
 |   11|  Juki DDL-5550N | ![](https://m.media-amazon.com/images/I/51KLCUvhxXL.jpg)  |Industrial   |  [Manual](https://seattlemakers.org/wp-content/uploads/2019/01/Juki-Industrial-DDL5550N7-Manual.pdf), [Parts List](https://www.juki.co.jp/industrial_j/download_j/manual_j/ddl5550n/ddl5550n/menu/pdf/partslist.pdf) |[Video](https://www.youtube.com/watch?v=2PJII-fOnp4) |   |   | |
 | 12| Atlas AT-810 (post-bed)|   |Industrial, Leather Shoes   |[Threading Guide](https://drive.google.com/file/d/1AenT711dKAPRoj6nShxTgWEogBSFR1M8/view), [Bobbin Winding Guide](https://docs.google.com/document/d/1vfZpJBJ5r-zg9dv_SxPHU5FhG5zEepLKb4FrNoA4XRw/edit?tab=t.0)   |[Threading Guide](https://www.youtube.com/watch?v=C9tWc9UM1xc)   |   ||
 |   11|  Janome CoverPro 1000CP |   | Coverstitch   |   |   |   | |
-| 13| Yamata FY5318|   |Industrial   |   |   |   ||
+| 13| Yamata FY5318|   |Industrial   |   |[Important Tips!!!](https://docs.google.com/document/d/1BudIyhbvqrJg28uH98vcciTPKZ1a6dSnC09qskjla-Y/edit?tab=t.0#heading=h.1vg0offl84at),    |[Threading Guide](https://drive.google.com/file/d/1NhcXD5nrhHsLlZ8ld0VB_SPRtNPQsZlt/view),[Pre-Threaded](https://drive.google.com/file/d/1jdR1N0KAV5-hRul2g9A8fZSr8VyD_lXA/view)    ||
 
 
 
