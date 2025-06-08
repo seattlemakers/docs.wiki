@@ -19,7 +19,7 @@
 |   9|  Janome HD-1000BE (black) | <img alt="Photo of Janome HD1000" src="https://www.janome.com/nitropack_static/BjITXZysbsCxaoQESuVFVSyvfwDagxPK/assets/images/optimized/rev-df50ecb/www.janome.com/wp-content/uploads/2024/10/hd1000be-main.jpg" width="100"/>  | Heavier Garments, Basics   | [Manual](https://seattlemakers.org/wp-content/uploads/2019/01/Janome-HD-1000-Manual.pdf)  |   | [Manufacturer Website](https://www.janome.com/product/hd-1000-black-edition/)|
 | 10| Speedylock White Differential 1800|   |Serger   |   |   |   ||
 |   11|  Juki DDL-5550N | ![](https://m.media-amazon.com/images/I/51KLCUvhxXL.jpg)  |Industrial   |  [Manual](https://seattlemakers.org/wp-content/uploads/2019/01/Juki-Industrial-DDL5550N7-Manual.pdf), [Parts List](https://www.juki.co.jp/industrial_j/download_j/manual_j/ddl5550n/ddl5550n/menu/pdf/partslist.pdf) |[Video](https://www.youtube.com/watch?v=2PJII-fOnp4) |   |   | |
-| 12| Atlas AT-810 (post-bed)|   |Indstrial, Leather Shoes   |   |   |   ||
+| 12| Atlas AT-810 (post-bed)|   |Industrial, Leather Shoes   |[Bobbin Winding Guide](https://docs.google.com/document/d/1vfZpJBJ5r-zg9dv_SxPHU5FhG5zEepLKb4FrNoA4XRw/edit?tab=t.0)   |[How to thread](https://www.youtube.com/watch?v=C9tWc9UM1xc)   |   ||
 |   11|  Janome CoverPro 1000CP |   | Coverstitch   |   |   |   | |
 | 13| Yamata FY5318|   |Industrial   |   |   |   ||
 
