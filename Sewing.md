@@ -1,3 +1,7 @@
+<!-- If you are new to editing markdown, here is the GitHub documentation: https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax -->
+
+
+
 > [!IMPORTANT]
 > This is a conversion from <https://seattlemakers.org/wiki/sewing/>. Contents are pending review.
 
