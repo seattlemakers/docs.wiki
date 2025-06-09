@@ -1,28 +1,28 @@
 # Tools and Equipment
 
-Our 11,000 sq ft space is fully-equipped with everything you need to bring your projects to life. We have the tools to help you explore age-old crafts like woodworking and sewing, digital era innovations like 3D printing and laser cutting, and maybe even some art forms you have never heard of before!
+Our 11,000 sq ft space is fully-equipped with everything you need to bring your projects to life. We have the tools to help you everything from explore age-old crafts like woodworking and sewing to digital era innovations like 3D printing and laser cutting!
 
-We’re always updating our equipment, but below is a selection of the tools available to our members. Be sure to come in for a [tour](https://seattlemakers.org/events/) to see everything we have in store!
+We’re always updating our equipment, but below is a selection of the tools available to our members. Be sure to come in for a [tour](https://seattlemakers.org/events/) to see everything we have in this amazing space!
 
 ## Available Equipment Categories
 
 *   [Hand Tools](#hand-tools)
-*   [Laser Cutters](#laser-cutters) - [Laser Cutting Department](Laser-Cutting)
-*   [3D Printers (FDM)](#3d-printers-fdm) - [3D Printing Department](3D-Printing)
-*   [SLA Printer (Resin)](#sla-printer-resin) - [3D Printing Department](3D-Printing)
-*   [Screen Printing](#screen-printing) - [Screen Printing Department](Screen-Printing)
-*   [Metal CNC Mill](#metal-cnc-mill) - [CNC Department](CNC)
-*   [Wood CNC Router](#wood-cnc-router) - [CNC Department](CNC) | [Shapeoko Guide](Shapeoko-Cnc-Router)
+*   [Laser Cutters](#laser-cutters)
+*   [3D Printers (FDM)](#3d-printers-fdm)
+*   [SLA Printer (Resin)](#sla-printer-resin)
+*   [Screen Printing](#screen-printing)
+*   [Metal CNC Mill](#metal-cnc-mill)
+*   [Wood CNC Router](#wood-cnc-router)
 *   [Woodworking](#woodworking)
-*   [Electronics](#electronics) - [Electronics Department](Electronics)
-*   [Sewing](#sewing) - [Sewing Department](Sewing)
+*   [Electronics](#electronics)
+*   [Sewing](#sewing)
 *   [Classroom](#classroom)
 
 ---
 
 ## Hand Tools
 
-> These tools are available for all certified members to use.
+> These tools are available for all members to use.
 
 ### General Tools
 *   Screwdrivers
@@ -35,7 +35,6 @@ We’re always updating our equipment, but below is a selection of the tools ava
 ### Power Tools
 *   Drill – Dewalt 20v Cordless
 *   Impact driver – Dewalt 20v Cordless
-*   Band saw – safety training required
 
 ### Specialty Tools
 *   Soldering iron – Hakko
@@ -64,10 +63,6 @@ We’re always updating our equipment, but below is a selection of the tools ava
     *   See full list [here](https://seattlemakers.org/wp-content/uploads/2019/12/Laser-cut-and-dont-cut-materials-list.pdf)
 *   **Certification:** [Required](https://seattlemakers.org/catalog#lasercert) for solo use.
 *   **File type:** .dxf, .ai (Adobe Illustrator – single artboard only)
-*   **Pricing:** Charged in 15-minute increments. Material/Consulting NOT included.
-    *   Non-Members (We Do It For You): $3.00 / minute
-    *   Uncertified Members (Guided Use): $2.00 / minute
-    *   Certified Members (Self-Serve): $1.00 / minute
 *   **Links:** [Buy time](https://seattlemakers.org/store/time-laser/) | [Schedule time](https://seattlemakers.org/schedule/#lasers)
 
 ---
@@ -89,10 +84,6 @@ We’re always updating our equipment, but below is a selection of the tools ava
 *   **Materials NO:** ABS (due to fumes).
 *   **Certification:** [Required](https://seattlemakers.org/catalog#3dcert) for solo use. Covers printing; for modeling, see [TinkerCad course](https://seattlemakers.org/catalog#tinkercad).
 *   **File type:** .stl, .obj, .mk3
-*   **Pricing:** Charged in 30-minute increments. Material IS included. Consulting NOT included.
-    *   Non-Members (We Do It For You): $25 minimum (first 30 min), $7.50 per additional 30 min
-    *   Uncertified Members (Guided Use): $5 per 30 minutes
-    *   Certified Members (Self-Serve): $2.50 per 30 minutes
 *   **Links:** [Buy time](https://seattlemakers.org/store/time-3d/) | [Schedule time](https://seattlemakers.org/schedule/#3dprinters)
 
 ---
@@ -107,10 +98,6 @@ We’re always updating our equipment, but below is a selection of the tools ava
 *   **Materials NO:** Any material not approved by Seattle Makers (ask us).
 *   **Certification:** Required for guided use (coming soon). [3D Printer certification](https://seattlemakers.org/catalog#3dcert) is a prerequisite.
 *   **File type:** .stl
-*   **Pricing:** Charged by volume (mL). Material IS included. Consulting NOT included.
-    *   Non-Members (We Do It For You): $2.00 / mL
-    *   Uncertified Members (Guided Use): $1.00 / mL
-    *   Certified Members (Self-Serve): Not available
 *   **Links:** Ability to buy/schedule time coming soon.
 
 ---
@@ -140,10 +127,6 @@ We’re always updating our equipment, but below is a selection of the tools ava
 *   **Accessories:** Touch probe, endmills, flycutters, vise, tooling plate
 *   **Certification:** Not currently offered. [Let us know](https://seattlemakers.org/contact#contact) if interested.
 *   **File type:** .svg, .dxf
-*   **Pricing:** Charged in 30-minute increments. Material/Consulting NOT included.
-    *   Non-Members (We Do It For You): Quote available upon request
-    *   Uncertified Members (Guided Use): $1.75 / minute
-    *   Certified Members (Self-Serve): Not available
 *   **Links:** [Buy time](https://seattlemakers.org/store/time-metal-mill/)
 
 ---
@@ -159,10 +142,6 @@ We’re always updating our equipment, but below is a selection of the tools ava
 *   **Materials NO:** Metal, glass
 *   **Certification:** [VCarve design class](https://seattlemakers.org/catalog#vcarve) AND [machine certification](https://seattlemakers.org/catalog#CNCcert) required for solo use.
 *   **File type:** .svg, .dxf (Check VCarve compatibility)
-*   **Pricing:** Charged in 30-minute increments. Material/Consulting NOT included.
-    *   Non-Members (We Do It For You): Quote available upon request
-    *   Uncertified Members (Guided Use): $1.75 / minute
-    *   Certified Members (Self-Serve): $0.50 / minute
 *   **Links:** [Buy time](https://seattlemakers.org/store/time-wood-mill/) | [Schedule time](https://seattlemakers.org/schedule/#woodCNC)
 
 **Note:** A larger CNC (4'x10') is being set up and will be available soon.
@@ -367,7 +346,7 @@ We welcome members bringing their own tools to the makerspace:
 - Some equipment may not be approved due to safety concerns
 
 ### Tool Borrowing
-- Tools must remain at the makerspace (inside, on the balcony, or in the parking lot)
+- Tools must remain at the makerspace (inside or in the parking lot)
 - We cannot lend tools for off-site use due to insurance and staffing limitations
 - Alternative local tool libraries are available:
   - [Phinney Ridge Neighborhood Association](https://www.phinneycenter.org/tools/) (Wallingford)
