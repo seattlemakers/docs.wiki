@@ -4,6 +4,7 @@ This is the department homepage for Electronics.
 ## How-to
 
 - [Digital Music Workshop: Raspberry Pi and SunVox](https://github.com/seattlemakers/docs/wiki/Digital-Music-Workshop)
+- [NeoPixel LED Clock](https://github.com/seattlemakers/docs/wiki/NeoPixel-LED-Clock)
 
 ## Reference
 - [Electronics pricing](https://github.com/seattlemakers/docs/wiki/Electronics-pricing)
