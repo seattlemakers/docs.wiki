@@ -14,3 +14,5 @@ This is the department homepage for laser cutting.
 
 ## Lightburn
 [Lightburn Configuration and Discount Code](https://github.com/seattlemakers/docs/wiki/Lightburn-75%25-off)
+The size of the beds in the laser cutters are:
+X = 900mm, Y = 600mm
