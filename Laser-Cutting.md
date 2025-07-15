@@ -11,3 +11,6 @@ This is the department homepage for laser cutting.
 - Specifications of our laser cutters
 ## Explanation
 - How does an infrared laser work?
+
+##Lightburn
+[Lightburn Configuration and Discount Code](https://github.com/seattlemakers/docs/wiki/Lightburn-75%25-off)
