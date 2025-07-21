@@ -364,6 +364,12 @@ If equipment is damaged due to a member's negligent actions that clearly violate
 
 ---
 
+## Reservations and Resource Calendars
+
+You can access unique calendars for our resources: [Google Calendars](https://seattlemakers.org/resource-calendars/)
+
+---
+
 ## Equipment Questions or Issues
 
 For questions about tool usage or to report equipment issues, please contact the staff on duty or email contact@seattlemakers.org.
