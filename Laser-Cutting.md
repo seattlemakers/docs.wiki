@@ -6,6 +6,7 @@ This is the department homepage for laser cutting.
 ## How-to
 - Laser cutting checklist
 - How to do a materials test
+- [How to make nametags](https://github.com/seattlemakers/docs/wiki/How-to-make-nametags)
 - How to cut cotton fabric:
 
 NOTE that we used 100% cotton fabric with no metallic, glittery or other funky dyes. Please be careful to check the laser materials safety sheets before using any other kinds of fabric.
