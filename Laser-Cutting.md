@@ -28,5 +28,6 @@ Note: test worked for up to 8 layers of cotton fabric. You might be able to do m
 
 ## Lightburn
 [Lightburn Configuration and Discount Code](https://github.com/seattlemakers/docs/wiki/Lightburn-75%25-off)
+
 The size of the beds in the laser cutters are:
 X = 900mm, Y = 600mm
