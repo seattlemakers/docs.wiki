@@ -20,6 +20,7 @@ With Air Assist
 Note: test worked for up to 8 layers of cotton fabric. You might be able to do more but we didn’t test beyond that. Lighter almost white color fabrics had more burning and more chances of maybe having a tiny spot not completely laser through. This only happened minimally though. Also any burning was easily covered by the seam allowance on the project and can’t be seen in the final results. Taping the fabric to the bed with masking tape worked well to prevent flutters.
 
 ## Reference
+- The size of the beds in the laser cutters are: X = 900mm, Y = 600mm (35" x 23")
 - List of laserable materials
 - Specifications of our laser cutters
 ## Explanation
