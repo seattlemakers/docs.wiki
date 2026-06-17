@@ -6,7 +6,7 @@
 Download the free 30-day trial of Lightburn software for use on the laser cutters [here](https://lightburnsoftware.com/pages/trial-version-try-before-you-buy).  This is a great option for the remote certifications.
 
 ### Full license option
-Purchase the Lightburn software license [here](https://lightburnsoftware.com/collections/frontpage/products/lightburn-dsp).  *Note: Seattle Makers monthly members get a discounted rate: use the discount code sent in your certification receipt email to pay only $50 (plus tax) instead of $200.  If you are a member certified on the lasers and don’t have the code, send us an email (contact@seattlemakers.org) and we’ll send it to you.*
+Purchase the Lightburn software license [here](https://lightburnsoftware.com/products/lightburn-pro).  *Note: Seattle Makers monthly members get a discounted rate: use the discount code sent in your certification receipt email to pay only $50 (plus tax) instead of $200.  If you are a member certified on the lasers and don’t have the code, send us an email (contact@seattlemakers.org) and we’ll send it to you.*
 
 ## Setup after download and installation:
 When prompted, enter the following settings to enter our laser’s specification:
