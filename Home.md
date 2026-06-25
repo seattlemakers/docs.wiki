@@ -10,6 +10,7 @@
 - [[Space Policies]]
 
 ### Departments
+  - [[Arts-and-Crafts]]
   - [[3D Printing]]
   - [[CNC]]
   - [[Ceramics]]
