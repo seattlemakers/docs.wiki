@@ -32,3 +32,7 @@ To find these settings manually, click on “Window” > “laser” > select th
  8. Select origin to be in the rear right
  9. Click next
 10. Click finish
+
+## Setup on Linux 
+
+Lightburn ended native Linux support after v1.7. [Winboat](https://github.com/TibixDev/winboat) provides an easy way of running recent versions in Linux using a Windows VM. In the Winboat setup wizard, select "Windows 10 Pro" as the base (Windows 11 also works, but it consumes more resources). After installation, go to "Apps" and select "Windows Desktop" to open a remote desktop window, where you can run the Lightburn installer. Tested with Lightburn v2.1.03 on NixOS.
